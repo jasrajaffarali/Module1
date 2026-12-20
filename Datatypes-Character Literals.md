@@ -16,7 +16,8 @@ print(ch1)
 print(ch2)
 ```
 ## Output
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/eda61e98-58b4-4432-ba33-ae8edacd7bb7" />
+<img width="1269" height="676" alt="{8FD7262D-19DE-401E-8B17-374F31E9D75F}" src="https://github.com/user-attachments/assets/894d360e-bfe6-4da1-81c3-c8501c08f4e0" />
+
 
 ## Result
  The Python program to print the characters 'T' and 'a' using character literals was executed successfully and the output was verified.
