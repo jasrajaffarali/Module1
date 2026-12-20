@@ -24,7 +24,8 @@ print("Imaginary Part:", x.imag)
 ```
 
 ## Output
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/20057020-0587-48b2-8e40-96ea094c19b6" />
+<img width="1265" height="674" alt="{C2932F14-D8A4-48A1-8375-6FC9C25FB88B}" src="https://github.com/user-attachments/assets/610038eb-a107-47a2-ac8c-49ff15522042" />
+
 
 ## Result
 The Python program to create a complex number from two integers and print its real and imaginary parts was executed successfully and the output was verified.
